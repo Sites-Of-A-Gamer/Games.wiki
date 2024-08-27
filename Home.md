@@ -254,7 +254,7 @@
 
   
   
- . <a href="https://scratch.mit.edu/projects/1010757735/fullscreen"> <img id="ScratchLogo" align="left" alt="Icon" height="90" src="ScratchLogo.jpg"></a></p>
+ . <a href="https://scratch.mit.edu/projects/1010757735/fullscreen"> <img id="ScratchLogo" align="left" alt="Icon" height="90" src="https://github.com/Sites-Of-A-Gamer/Games/blob/main/ScratchLogo.jpg"></a></p>
 <p>.
   
   
